@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "dev frontend",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "cd /d C:\\Users\\user\\Documents\\PROJECTS\\frontend && \"C:\\Program Files\\nodejs\\node.exe\" \"C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npx-cli.js\" vite"],
+      "isBackground": true,
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false
+      }
+    },
+    {
+      "label": "dev backend",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "cd /d C:\\Users\\user\\Documents\\PROJECTS\\backend && \"C:\\Program Files\\nodejs\\node.exe\" server.js"],
+      "isBackground": true,
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false
+      }
+    }
+  ]
+}
